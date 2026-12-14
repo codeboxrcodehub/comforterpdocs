@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting//user-guide/vc-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Vendor Client Manager Guide for Comfort Accounting"
 twitterDescription: "Complete guide to using the Vendor Client Manager in Comfort Accounting. Learn how to manage vendors, clients, suppliers, and customer accounts with contact details and financial tracking."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting//user-guide/vc-manager"
 

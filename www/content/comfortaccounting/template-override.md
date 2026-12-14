@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/template-override"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Template Override Guide for Comfort Accounting"
 twitterDescription: "Learn how to override Comfort Accounting templates to customize layouts and design. Complete guide for creating custom templates using child themes and WordPress template hierarchy."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/template-override"
 

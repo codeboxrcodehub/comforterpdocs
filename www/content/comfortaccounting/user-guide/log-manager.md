@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/log-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Log Manager Guide for Comfort Accounting"
 twitterDescription: "Learn how to use the Log Manager in Comfort Accounting to track user activities, monitor transaction changes, and maintain complete audit trails for financial compliance and security."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/log-manager"
 

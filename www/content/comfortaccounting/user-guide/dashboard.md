@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/dashboard"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Dashboard Guide for Comfort Accounting"
 twitterDescription: "Master the Comfort Accounting dashboard with our comprehensive guide. Learn to navigate financial overviews, use quick actions, and customize your accounting dashboard in Comfort ERP."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/dashboard"
 

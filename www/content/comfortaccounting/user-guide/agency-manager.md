@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/agency-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Agency Manager Guide for Comfort Accounting"
 twitterDescription: "Learn how to use the Agency Manager in Comfort Accounting. Complete guide for managing multiple agencies, client accounts, and financial data across different agency entities."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/agency-manager"
 

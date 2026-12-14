@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/hooks-and-filters"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Hooks and Filters for Comfort Invoice"
 twitterDescription: "Complete developer reference for Comfort Invoice hooks and filters. Extend and customize invoice functionality with action hooks, filter hooks, and custom code examples."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/hooks-and-filters"
 

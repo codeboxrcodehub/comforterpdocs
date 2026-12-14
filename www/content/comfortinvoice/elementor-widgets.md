@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/elementor-widgets"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Elementor Widgets for Comfort Invoice"
 twitterDescription: "Learn how to use Comfort Invoice Elementor widgets to display and manage invoices with drag-and-drop ease. Create custom invoice layouts and payment forms using Elementor page builder."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/elementor-widgets"
 

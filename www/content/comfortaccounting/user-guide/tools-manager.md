@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/tools-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Tools Manager Guide for Comfort Accounting"
 twitterDescription: "Learn how to use the Tools Manager in Comfort Accounting for data management, import/export operations, system maintenance, and various accounting utilities to optimize your financial workflows."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/tools-manager"
 

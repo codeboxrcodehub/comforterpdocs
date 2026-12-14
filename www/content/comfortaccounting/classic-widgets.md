@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/classic-widgets"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Classic Widgets for Comfort Accounting"
 twitterDescription: "Learn about classic widgets in Comfort Accounting for displaying financial data. Setup dashboard widgets, sidebar widgets and financial overview tools in your ERP system."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/classic-widgets"
 

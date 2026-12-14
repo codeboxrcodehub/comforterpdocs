@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/classic-widgets"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Classic Widgets for Comfort Invoice"
 twitterDescription: "Learn how to use Comfort Invoice classic widgets to display invoice information in sidebars. Show recent invoices, payment status, and client invoice data anywhere on your site."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/classic-widgets"
 

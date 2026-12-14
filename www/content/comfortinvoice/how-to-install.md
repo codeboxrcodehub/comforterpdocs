@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/how-to-install"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "How to Install Comfort Invoice Plugin"
 twitterDescription: "Follow our step-by-step guide to install and activate the Comfort Invoice WordPress plugin. Learn both manual upload and admin panel methods for successful invoice system setup."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/how-to-install"
 

@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 #ogImage: "/comfort-bookings-complete-booking-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortbookings/"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Comfort Bookings & Appointments – Bookings & Appointments solution for WordPress"
 twitterDescription: "Comfort Bookings & Appointments is a streamlined WordPress solution for managing appointments, meetings, or services with ease. Perfect for freelancers, small businesses, and service providers, it simplifies scheduling with customizable booking types, flexible durations, and availability controls."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 #twitterImage: "/comfort-bookings-complete-booking-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortbookings/"
 

@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/how-to-install"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "How to Install Comfort Accounting Plugin"
 twitterDescription: "Learn how to install and setup the Comfort Accounting module in Comfort ERP. Complete installation guide with step-by-step instructions for WordPress ERP system setup."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/how-to-install"
 

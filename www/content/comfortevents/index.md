@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 #ogImage: "/comfort-events-complete-events-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortevents/"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Comfort Events – Complete Events solution for WordPress"
 twitterDescription: "A powerful event management plugin for WordPress."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 #twitterImage: "/comfort-events-complete-events-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortevents/"
 

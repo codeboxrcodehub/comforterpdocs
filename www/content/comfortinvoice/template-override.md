@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/template-override"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Template Override Guide for Comfort Invoice"
 twitterDescription: "Learn how to override Comfort Invoice templates to create custom invoice designs and layouts. Complete guide for customizing PDF invoices, email templates, and invoice styling."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/template-override"
 

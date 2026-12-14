@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/hooks-and-filters"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Hooks and Filters for Comfort Accounting"
 twitterDescription: "Complete reference guide for Comfort Accounting hooks and filters. Learn how to extend and customize functionality using action hooks and filter hooks with practical code examples."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/hooks-and-filters"
 

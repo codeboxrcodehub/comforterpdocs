@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/customer-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Customer Manager Guide for Comfort Invoice"
 twitterDescription: "Learn how to use the Customer Manager in Comfort Invoice to manage client information, create customer profiles, and organize contact details for efficient client invoicing and communication."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/customer-manager"
 

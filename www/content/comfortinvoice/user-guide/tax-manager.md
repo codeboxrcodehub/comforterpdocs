@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/tax-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Tax Manager Guide for Comfort Invoice"
 twitterDescription: "Learn how to use the Tax Manager in Comfort Invoice to configure tax settings, set up tax rates and classes, and automate tax calculations for your invoices and billing."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/tax-manager"
 

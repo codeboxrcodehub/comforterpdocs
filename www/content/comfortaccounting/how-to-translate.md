@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/how-to-translate"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "How to Translate Comfort Accounting"
 twitterDescription: "Learn how to translate Comfort Accounting module into different languages. Complete guide for multilingual setup, localization, and creating custom translations for your Comfort ERP system."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/how-to-translate"
 

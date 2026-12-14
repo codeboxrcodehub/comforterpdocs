@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Comfort Accounting for WordPress – Complete Documentation & Setup Guide"
 twitterDescription: "Comfort Accounting provides stress-free, personalized bookkeeping and financial management services for small businesses. Ditch the accounting anxiety and get clear, friendly guidance for your finances."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/"
 

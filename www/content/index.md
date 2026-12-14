@@ -12,7 +12,7 @@ ogUrl: "https://docs.comforterp.com"
 twitterCard: "website"
 twitterTitle: "Comfort ERP Documentation for WordPress"
 twitterDescription: "Comfort ERP Documentation for WordPress. Accounting, Inventory & Invoice and much more modules of erp."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/seo.png"
 twitterUrl: "https://docs.comforterp.com"
 
@@ -30,9 +30,9 @@ actions:
     to: https://comforterp.com/
     target: _blank
 logo:
-    light: /comforterp_logo_brand_vertical.png
-    dark: /comforterp_logo_brand_vertical.png
-    alt: Comfort ERP Logo
+    light: /erp_doc_hero.webp
+    dark: /erp_doc_hero.webp
+    alt: Comfort ERP Documentation Hero Image
 ---
 
 #title
@@ -77,6 +77,44 @@ features:
   link: /comfortevents
 ---
 ::
+
+<!-- Documentation & AI Resources -->
+<div class="ai-resource-section">
+    <div class="ai-resource-header">
+        <h2>Documentation & AI Resources</h2>
+        <p>
+            Explore ComfortERP documentation through structured resources
+            for developers, search engines, and AI assistants.
+        </p>
+    </div>
+    <div class="ai-resource-grid">
+        <div class="ai-resource-card">
+            <div class="ai-resource-icon">⌘</div>
+            <h3>Sitemap XML</h3>
+            <p>Discover all available ComfortERP documentation URLs.</p>
+            <a href="/sitemap.xml" target="_blank" rel="noopener">
+                View Sitemap <span>→</span>
+            </a>
+        </div>
+        <div class="ai-resource-card">
+            <div class="ai-resource-icon">📄</div>
+            <h3>LLMs.txt</h3>
+            <p>A structured index of ComfortERP documentation for AI assistants.</p>
+            <a href="/llms.txt" target="_blank" rel="noopener">
+                View LLMs.txt <span>→</span>
+            </a>
+        </div>
+        <div class="ai-resource-card">
+            <div class="ai-resource-icon">🤖</div>
+            <h3>LLMs Full</h3>
+            <p>Access the complete ComfortERP documentation in one text file.</p>
+            <a href="/llms-full.txt" target="_blank" rel="noopener">
+                View Full Documentation <span>→</span>
+            </a>
+        </div>
+    </div>
+</div>
+
 
 <!-- Custom home layout -->
 <div class="custom-layout custom-layout-1">

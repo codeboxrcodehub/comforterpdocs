@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/code-samples"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Code Samples for Comfort Accounting"
 twitterDescription: "Browse practical code samples and examples for Comfort Accounting. Get ready-to-use code snippets for customization, integration, and extending your ERP accounting functionality."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/code-samples"
 

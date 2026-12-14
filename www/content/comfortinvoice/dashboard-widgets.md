@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/dashboard-widgets"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Dashboard Widgets for Comfort Invoice"
 twitterDescription: "Learn about Comfort Invoice dashboard widgets for real-time invoice analytics. Monitor pending invoices, payment status, revenue metrics, and financial overview directly from your WordPress dashboard."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/dashboard-widgets"
 

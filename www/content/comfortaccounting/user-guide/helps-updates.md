@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/helps-updates"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Helps & Updates Guide for Comfort Accounting"
 twitterDescription: "Access help resources and update guides for Comfort Accounting. Find troubleshooting tips, FAQs, version update instructions, and support documentation for your ERP accounting module."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/helps-updates"
 

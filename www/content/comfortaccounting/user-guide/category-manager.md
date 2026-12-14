@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting//user-guide/category-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Category Manager Guide for Comfort Accounting"
 twitterDescription: "Learn how to use the Category Manager in Comfort Accounting to organize transactions, set up expense and income categories, and manage your financial categorization system."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting//user-guide/category-manager"
 

@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/payment-history-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Payment History Manager Guide for Comfort Invoice"
 twitterDescription: "Learn how to use the Payment History Manager in Comfort Invoice to track payments, monitor payment status, view transaction history, and generate payment reports for your invoices."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/payment-history-manager"
 

@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/item-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Item Manager Guide for Comfort Invoice"
 twitterDescription: "Learn how to use the Item Manager in Comfort Invoice to manage products, services, and invoice items. Create item catalogs, set pricing, configure taxes, and organize items for quick invoicing."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/item-manager"
 

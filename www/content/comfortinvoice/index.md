@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Comfort Inventory & Invoice – Complete Invoice & Inventory Plugin for WordPress"
 twitterDescription: "Manage inventory, create invoices, and track sales easily with Comfort Inventory & Invoice. A complete inventory and billing plugin for WordPress."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/"
 

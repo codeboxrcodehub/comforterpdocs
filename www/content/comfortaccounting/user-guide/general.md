@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/general"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "General Guide for Comfort Accounting"
 twitterDescription: "Get started with Comfort Accounting general user guide. Learn basic navigation, dashboard features, and essential functions for managing your accounting in Comfort ERP system."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/general"
 

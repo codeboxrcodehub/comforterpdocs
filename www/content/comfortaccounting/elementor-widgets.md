@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/elementor-widgets"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Elementor Widgets for Comfort Accounting"
 twitterDescription: "Learn how to use Elementor widgets for Comfort Accounting. Display financial data, reports, and accounting elements using drag-and-drop Elementor page builder integration."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/elementor-widgets"
 

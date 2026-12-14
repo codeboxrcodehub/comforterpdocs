@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/woo-integration"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "WooCommerce Integration Guide for Comfort Invoice"
 twitterDescription: "Learn how to integrate Comfort Invoice with WooCommerce for automatic invoice generation. Sync orders, create automated invoices, and streamline ecommerce billing workflows seamlessly."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/woo-integration"
 
