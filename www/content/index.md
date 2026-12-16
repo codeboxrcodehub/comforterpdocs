@@ -46,36 +46,43 @@ Accounting, Inventory & Invoice
 ::features-section
 ---
 features:
-- icon:
-    light: /comfortaccounting_logo_black.png
-    dark: /comfortaccounting_logo_white.png
-    alt: Comfort Accounting logo
+- icon: lucide:calculator
   title: Comfort Accounting
-  details: Comprehensive Accounting solution for WordPress
+  details: Track income and expenses, streamline financial reporting, all without leaving WordPress
   link: /comfortaccounting
   to: /comfortaccounting
-- icon:
-    light: /comfortinvoice_logo_black.png
-    dark: /comfortinvoice_logo_white.png
-    alt: Comfort Invoice logo
+
+- icon: lucide:receipt-text
   title: Comfort Inventory & Invoice
-  details: Invoice solution inside WordPress for SME business
+  details: Manage invoices, customers, payments, inventory, and taxes from your WordPress dashboard
   link: /comfortinvoice
-- icon:
-    light: /comfortbookings_icon_black.svg
-    dark: /comfortbookings_icon_white.svg
-    alt: Comfort Bookings logo
+
+- icon: lucide:calendar-check
   title: Comfort Bookings
   details: Bookings & Appointments system for SME business inside WordPress
   link: /comfortbookings
-- icon:
-    light: /comfortevents_logo_black.svg
-    dark: /comfortevents_icon_white.svg
-    alt: Comfort Events logo
+
+- icon: lucide:calendar-days
   title: Comfort Events
   details: A powerful event management plugin for WordPress.
   link: /comfortevents
+
+- icon: lucide:file-user
+  title: Comfort Resume
+  details: Build and showcase professional resumes directly in WordPress
+  link: /comfortresume
+
+- icon: lucide:briefcase-business
+  title: Comfort Job Board
+  details: Create, moderate, and display job listings with a modern dashboard, frontend submission, categories, and email notifications
+  link: /comfortjob
+
+- icon: lucide:clipboard-list
+  title: Comfort Job App
+  details: Custom application forms, file uploads, moderation, status steps, and email notifications. Works with Comfort Job
+  link: /comfortjobapp
 ---
+
 ::
 
 <!-- Documentation & AI Resources -->
@@ -89,7 +96,7 @@ features:
     </div>
     <div class="ai-resource-grid">
         <div class="ai-resource-card">
-            <div class="ai-resource-icon">⌘</div>
+            <div class="ai-resource-icon bg-primary/20">⌘</div>
             <h3>Sitemap XML</h3>
             <p>Discover all available ComfortERP documentation URLs.</p>
             <a href="/sitemap.xml" target="_blank" rel="noopener">
@@ -97,7 +104,7 @@ features:
             </a>
         </div>
         <div class="ai-resource-card">
-            <div class="ai-resource-icon">📄</div>
+            <div class="ai-resource-icon bg-primary/20">📄</div>
             <h3>LLMs.txt</h3>
             <p>A structured index of ComfortERP documentation for AI assistants.</p>
             <a href="/llms.txt" target="_blank" rel="noopener">
@@ -105,7 +112,7 @@ features:
             </a>
         </div>
         <div class="ai-resource-card">
-            <div class="ai-resource-icon">🤖</div>
+            <div class="ai-resource-icon bg-primary/20">🤖</div>
             <h3>LLMs Full</h3>
             <p>Access the complete ComfortERP documentation in one text file.</p>
             <a href="/llms-full.txt" target="_blank" rel="noopener">
