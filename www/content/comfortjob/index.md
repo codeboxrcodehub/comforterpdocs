@@ -22,6 +22,12 @@ keywords: "WordPress job board, job listings plugin, job manager alternative, WP
 
 # Comfort Job Documentation
 
-Welcome to the [Comfort Job Board for WordPress](https://comforterp.com/product/comfort-job-wordpress-job-board-plugin){:target="_blank"} Documentation main page. 💼 Your WordPress site can run its own job board. Comfort Job lets you create, moderate and publish job listings from a clean dashboard. Employers can submit jobs from the frontend without the Pro addon, and candidates can narrow results with AJAX filters. Pro adds a company manager, so jobs can be posted under a company.
+Welcome to the [Comfort Job Board for WordPress](https://comforterp.com/product/comfort-job-wordpress-job-board-plugin){:target="_blank"} Documentation main page.
 
+**💼 Comfort Job Board** is a WordPress job listing and recruitment plugin. Employers can post and manage jobs while candidates can browse and apply—all from your site.
 
+### Key highlights
+- **Core tools**: Overview dashboard, job manager, category/tag/type managers (via free CBX Taxonomy plugin), settings, tools, email manager, and helps/updates.
+- **Job management**: Search/filter by title, company, dates, category, type & status; track applications; mark featured/remote; bulk actions.
+- **Practical features**: Monthly overview stats, role-based access, configurable listing settings (salary, categories, tags, types), and email notifications for publishing and creation.
+- **PRO**: Company manager, guest job creation & verification, frontend job dashboard, JSON export, BuddyPress activity integration, bookmarking (with CBX Bookmark), advanced emails, and settings import/export.

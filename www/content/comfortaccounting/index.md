@@ -22,4 +22,14 @@ keywords: "comfort accounting, wordpress accounting plugin, accounting for wordp
 
 # Comfort Accounting Documentation
 
-Welcome to the [Comfort Accounting for WordPress](https://comforterp.com/product/comfort-accounting-accounting-solution-for-wordpress){:target="_blank"} Documentation main page. 📊 Bring practical accounting management to your WordPress site with Comfort Accounting. Designed for small and mid-sized businesses, freelancers, agencies, and teams that need a focused accounting solution inside WordPress. Manage your accounting workflow across companies, agencies, or departments while keeping the system centered on accounting—not unnecessary complexity.
+Welcome to the [Comfort Accounting for WordPress](https://comforterp.com/product/comfort-accounting-accounting-solution-for-wordpress){:target="_blank"} Documentation main page.
+
+**📊 Comfort Accounting** Bring practical accounting management to your WordPress site with Comfort Accounting. Designed for small and mid-sized businesses, freelancers, agencies, and teams that need a focused accounting solution inside WordPress. Manage your accounting workflow across companies, agencies, or departments while keeping the system centered on accounting—not unnecessary complexity.
+
+### Key highlights
+- **Core tools**: Dashboard, agencies, categories (income/expense), accounts (cash & bank), vendors/clients, and income/expense log manager.
+- **Practical features**: File attachments on logs, multi-agency support, role/capability access control, and exports to PDF, Excel (XLS/XLSX/ODS), and JSON.
+- **Admin extras**: Settings (currency, attachments, components), tools (reset options, migrations, orphan data fixer), email manager, and helps/updates.
+- **PRO addons**: Frontend (full managers via shortcodes), Reports (summary statements), WooCommerce auto-logging, and Integrations (WooCommerce + Comfort Invoice).
+
+Requires WordPress 5.9+. Current stable version: **2.0.1**.

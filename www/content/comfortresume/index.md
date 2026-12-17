@@ -22,7 +22,16 @@ keywords: "resume builder, wordpress resume plugin, online resume, resume displa
 
 # Comfort Resume Documentation
 
-Welcome to the [Comfort Resume for WordPress](https://comforterp.com/product/comfort-resume-wordpress-resume-builder-plugin){:target="_blank"} Documentation main page. 📄 Your resumes can live on your own WordPress site. Comfort Resume lets you create, manage and display resumes right from WordPress. Choose from 15+ resume sections, let guests and logged-in users submit their own from a frontend dashboard, and export any resume as JSON. PDF export comes with the Pro addon. Portfolio sites and resume sharing portals both fit nicely.
+Welcome to the [Comfort Resume for WordPress](https://comforterp.com/product/comfort-resume-wordpress-resume-builder-plugin){:target="_blank"} Documentation main page.
+
+**📄 Comfort Resume Builder** is a WordPress resume/CV manager that lets users create, organize, and display professional resumes. It supports frontend submission, public resume pages, and archive listings.
+
+### Key highlights
+- **Core tools**: Overview dashboard, resume manager, category & tag managers (via free CBX Taxonomy plugin), settings, tools, email manager, and helps/updates.
+- **Frontend features**: Public resume submission, single resume display, and resume archive.
+- **Practical features**: Search/filter by user, category, type, status & privacy; role-based access; monthly overview stats; and email notifications for creation, drafts, publishing, and job applications.
+- **PRO**: Extra resume sections, JSON/PDF export, guest resume creation & verification, frontend resume dashboard, BuddyPress activity integration, bookmarking (with CBX Bookmark), advanced emails, and settings import/export.
+
 
 
 

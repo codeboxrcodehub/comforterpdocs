@@ -24,4 +24,13 @@ keywords: "WordPress Bookings plugin, Comfort Bookings, appointments, meetings, 
 
 Welcome to the [Comfort Bookings & Appointments for WordPress](https://comforterp.com/product/comfort-bookings-appointments-wordpress){:target="_blank"} Documentation main page.
 
+**Comfort Bookings & Appointments** is a WordPress plugin for managing appointments, meetings, and service bookings. It’s aimed at freelancers, small businesses, and service providers who need simple scheduling with time slots, availability rules, and optional payments.
+
+### Key highlights
+- **Modern stack**: Vue.js admin, vanilla JS frontend, Eloquent ORM (custom tables), migrations, and a capability-protected REST API.
+- **Core tools**: Booking service (type) manager, meeting/booking manager, orders, payments history, payment methods, emails, settings, and tools.
+- **Public features**: Guest booking with email verification, shortcodes for booking forms and service archives, timezone-aware availability.
+- **Service setup**: Durations/intervals, weekly availability, free or paid pricing packages, SEO/media, optional attachments and attendee import.
+- **PRO**: Calendar view, Stripe (and other online payments), Zoom/Google Meet links, PDF invoices/minutes, SMS gateways, and more.
+
 

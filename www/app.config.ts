@@ -283,7 +283,7 @@ export default defineAppConfig({
                 },
             ],
 
-            '/comfortresume/': [
+            '/comfortresume': [
                 {
                     text: 'Comfort Resume',
                     collapsible: true,
@@ -326,7 +326,7 @@ export default defineAppConfig({
                 },
             ],
 
-            '/comfortjob/': [
+            '/comfortjob': [
                 {
                     text: 'Comfort Job',
                     collapsible: true,
@@ -371,7 +371,7 @@ export default defineAppConfig({
                 },
             ],
 
-            '/comfortjobapp/': [
+            '/comfortjobapp': [
                 {
                     text: 'Comfort Job Application',
                     collapsible: true,
