@@ -22,6 +22,7 @@ keywords: "resume builder, wordpress resume plugin, online resume, resume displa
 
 # Comfort Resume Documentation
 
-Create resume in comfort
+Welcome to the [Comfort Resume for WordPress](https://comforterp.com/product/comfort-resume-wordpress-resume-builder-plugin){:target="_blank"} Documentation main page. 📄 Your resumes can live on your own WordPress site. Comfort Resume lets you create, manage and display resumes right from WordPress. Choose from 15+ resume sections, let guests and logged-in users submit their own from a frontend dashboard, and export any resume as JSON. PDF export comes with the Pro addon. Portfolio sites and resume sharing portals both fit nicely.
+
 
 

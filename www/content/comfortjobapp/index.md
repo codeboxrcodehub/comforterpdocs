@@ -22,6 +22,6 @@ keywords: "job application plugin, WordPress job application, apply for job Word
 
 # Comfort Job Application Documentation
 
-ComfortJobApp simplifies the job application process for candidates and recruiters. Manage applications efficiently with this plugin.
+Welcome to the [Comfort Job Application for WordPress](https://comforterp.com/product/comfort-job-application-plugin-for-wordpress){:target="_blank"} Documentation main page. 📝 Let candidates apply right from the job page. Comfort Job Application adds a custom form builder to Comfort Job. Create a separate form for each type of role and assign it to the job. Then review, filter and move applications forward from the dashboard. Candidates and employers also get a frontend dashboard to follow every application and interview step.
 
 

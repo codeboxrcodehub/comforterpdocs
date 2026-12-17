@@ -22,6 +22,6 @@ keywords: "WordPress Bookings plugin, Comfort Bookings, appointments, meetings, 
 
 # Comfort Bookings & Appointments Documentation
 
-Welcome to the Comfort Bookings & Appointments main page.
+Welcome to the [Comfort Bookings & Appointments for WordPress](https://comforterp.com/product/comfort-bookings-appointments-wordpress){:target="_blank"} Documentation main page.
 
 

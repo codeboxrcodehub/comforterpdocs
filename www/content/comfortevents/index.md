@@ -22,6 +22,6 @@ keywords: "WordPress Events plugin, Comfort Events, events, events for wordpress
 
 # Comfort Events Documentation
 
-Welcome to the Comfort Events main page.
+Welcome to the [Comfort Events for WordPress](https://comforterp.com/product/comfort-job-application-plugin-for-wordpress){:target="_blank"} Documentation main page.
 
 

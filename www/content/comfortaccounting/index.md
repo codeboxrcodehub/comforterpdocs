@@ -22,4 +22,4 @@ keywords: "comfort accounting, wordpress accounting plugin, accounting for wordp
 
 # Comfort Accounting Documentation
 
-Welcome to the Comfort Accounting main page.
+Welcome to the [Comfort Accounting for WordPress](https://comforterp.com/product/comfort-accounting-accounting-solution-for-wordpress){:target="_blank"} Documentation main page. 📊 Bring practical accounting management to your WordPress site with Comfort Accounting. Designed for small and mid-sized businesses, freelancers, agencies, and teams that need a focused accounting solution inside WordPress. Manage your accounting workflow across companies, agencies, or departments while keeping the system centered on accounting—not unnecessary complexity.
