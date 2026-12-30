@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/gutenberg-blocks"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Gutenberg Blocks for Comfort Invoice"
 twitterDescription: "Learn how to use Comfort Invoice Gutenberg blocks to display and manage invoices in the WordPress block editor. Create custom invoice layouts with drag-and-drop blocks and patterns."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/gutenberg-blocks"
 

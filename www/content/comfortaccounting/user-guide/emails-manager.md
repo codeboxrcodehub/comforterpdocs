@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/emails-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Emails Manager Guide for Comfort Accounting"
 twitterDescription: "Learn how to use the Emails Manager in Comfort Accounting to set up automated email notifications, customize email templates, and manage client communications for invoices and financial alerts."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/emails-manager"
 

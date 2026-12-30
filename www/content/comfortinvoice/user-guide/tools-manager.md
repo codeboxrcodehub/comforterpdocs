@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/tools-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Tools Manager Guide for Comfort Invoice"
 twitterDescription: "Learn how to use the Tools Manager in Comfort Invoice for system maintenance, data management, import/export operations, and various utilities to optimize your invoicing workflow."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/tools-manager"
 

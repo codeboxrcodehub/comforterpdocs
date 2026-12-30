@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/code-samples"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Code Samples for Comfort Invoice"
 twitterDescription: "Browse practical code samples and examples for Comfort Invoice. Get ready-to-use code snippets for custom invoice functions, integrations, and advanced invoice customization."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/code-samples"
 

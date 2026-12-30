@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/reports-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Reports Manager Guide for Comfort Accounting"
 twitterDescription: "Access advanced reporting features with Comfort Accounting Pro. Generate custom financial reports, analytics, and business intelligence dashboards for comprehensive financial insights."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/reports-manager"
 

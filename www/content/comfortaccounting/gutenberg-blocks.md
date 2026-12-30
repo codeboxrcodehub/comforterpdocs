@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/gutenberg-blocks"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Gutenberg Blocks for Comfort Accounting"
 twitterDescription: "Learn how to use Gutenberg blocks for Comfort Accounting. Display financial data, reports, and accounting elements using WordPress block editor with custom accounting blocks."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/gutenberg-blocks"
 

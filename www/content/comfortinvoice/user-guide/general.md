@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/general"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "General Guide for Comfort Invoice"
 twitterDescription: "Get started with Comfort Invoice general user guide. Learn basic navigation, essential features, and how to manage your invoicing system effectively in WordPress."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/general"
 

@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/how-to-translate"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "How to Translate Comfort Invoice"
 twitterDescription: "Learn how to translate Comfort Invoice into multiple languages. Complete guide for multilingual setup, invoice template localization, and creating custom translations for global clients."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/how-to-translate"
 

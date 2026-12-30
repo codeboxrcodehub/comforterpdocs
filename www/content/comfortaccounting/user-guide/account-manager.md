@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/account-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Account Manager Guide for Comfort Accounting"
 twitterDescription: "Complete guide to using the Account Manager in Comfort Accounting. Learn how to set up and manage your chart of accounts, account categories, and financial account structure."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/account-manager"
 

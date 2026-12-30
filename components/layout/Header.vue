@@ -40,7 +40,8 @@
         'md:container md:max-w-screen-2xl': config.main.padded,
       }"
     >
-      <LayoutHeaderTopLevelNav />
+<!--      <LayoutHeaderTopLevelNav />-->
+
     </div>
     <div v-if="showToc" class="lg:hidden">
       <LayoutToc is-small />

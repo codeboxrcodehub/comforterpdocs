@@ -23,6 +23,6 @@ You can install Comfort Events plugin from your wordpress dashboard -> Plugins -
 ## How to install “Comfort Events Pro”
 
 **Comfort Events Pro** doesn’t work without the core plugin **Comfort Event**. So, before you install the pro addon you need to have the core Comfort Events plugin installed and activated (if you want to activate this pro addon). So, Comfort Events Pro is an addon plugin for core plugin Comfort Event.
-To install “Comfort Events Pro you have to purchase [license and download](https://comforterp.com/product/comfort-accounting-accounting-solution-for-wordpress/#downloadarea) from our website and then install manually.
+To install “Comfort Events Pro you have to purchase [license and download](https://comforterp.com/product/comfort-events-conference-tickets-wordpress/#downloadarea) from our website and then install manually.
 
 **Last modified:** August 20, 2025

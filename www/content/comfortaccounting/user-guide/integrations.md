@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/integrations"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Integrations Guide for Comfort Accounting"
 twitterDescription: "Learn how to integrate Comfort Accounting with WooCommerce and Comfort Invoice. Automate sales data sync, order tracking, and invoice generation for seamless ecommerce accounting workflows."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/integrations"
 

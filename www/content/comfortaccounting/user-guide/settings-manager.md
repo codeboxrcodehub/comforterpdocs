@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/settings-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Settings Manager Guide for Comfort Accounting"
 twitterDescription: "Complete guide to the Settings Manager in Comfort Accounting. Learn how to configure accounting preferences, system settings, and customize your ERP accounting module to match your business needs."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-accounting-accounting-solution-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortaccounting/user-guide/settings-manager"
 

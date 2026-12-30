@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/invoice-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Invoice Manager Guide for Comfort Invoice"
 twitterDescription: "Learn how to use the Invoice Manager in Comfort Invoice to create, edit, and manage invoices efficiently. Master invoice templates, bulk actions, and complete invoice workflow management."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/invoice-manager"
 

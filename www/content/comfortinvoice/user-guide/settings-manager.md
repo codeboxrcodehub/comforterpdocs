@@ -9,10 +9,10 @@ ogSiteName: "Comfort ERP Documentation"
 ogImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 ogUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/settings-manager"
 
-twitterCard: "article"
+twitterCard: "summary_large_image"
 twitterTitle: "Settings Manager Guide for Comfort Invoice"
 twitterDescription: "Learn how to configure Comfort Invoice settings for optimal performance. Set up billing preferences, email notifications, payment options, and customize your invoice system to match your business needs."
-twitterSite: "@ComfortERP"
+twitterSite: "@comforterpwp"
 twitterImage: "/comfort-inventory-and-invoice-complete-invoice-plugin-for-wordpress.webp"
 twitterUrl: "https://docs.comforterp.com/comfortinvoice/user-guide/settings-manager"
 
